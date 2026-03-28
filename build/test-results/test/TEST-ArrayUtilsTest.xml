@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="ArrayUtilsTest" tests="10" skipped="0" failures="0" errors="0" timestamp="2026-03-28T02:33:05" hostname="MacBook-Pro-3.local" time="0.02">
+  <properties/>
+  <testcase name="testCountOfEmptyArray()" classname="ArrayUtilsTest" time="0.012"/>
+  <testcase name="testFindLastNull()" classname="ArrayUtilsTest" time="0.001"/>
+  <testcase name="testFindLastEmpty()" classname="ArrayUtilsTest" time="0.0"/>
+  <testcase name="testOddOrPositiveBothPositivesAndNegatives()" classname="ArrayUtilsTest" time="0.0"/>
+  <testcase name="testFindLastNonExistent()" classname="ArrayUtilsTest" time="0.001"/>
+  <testcase name="testOddOrPosAllPositives()" classname="ArrayUtilsTest" time="0.0"/>
+  <testcase name="testCountOfTargetAbsent()" classname="ArrayUtilsTest" time="0.0"/>
+  <testcase name="testOddOrPosNull()" classname="ArrayUtilsTest" time="0.001"/>
+  <testcase name="testCountOfTargetPresent()" classname="ArrayUtilsTest" time="0.001"/>
+  <testcase name="testFindLastExistsFirstElement()" classname="ArrayUtilsTest" time="0.0"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>
